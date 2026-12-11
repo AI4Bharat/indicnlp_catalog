@@ -27,6 +27,7 @@ Indian language NLP has come a long way. We feature a few resources that are ill
 <!-- vscode-markdown-toc -->
 * [Major Indic Language NLP Repositories](#MajorIndicLanguageNLPRepositories)
 * [Libraries and Tools](#Libraries)
+* - [Voice Chirag text helpers](https://github.com/remjackus-netizen/voice-chirag#offline-helpers): Text normalization for TTS in Hindi, Urdu and Indian English (numbers with lakh and crore, money, dates, times, acronyms), SRT subtitles, splitting long scripts into parts, and Hindi-to-Urdu script conversion. JavaScript and Python, MIT licence.
 * [Evaluation Benchmarks](#Benchmarks)
 * [Standards](#Standards)
 	* [Unicode Standard](#UnicodeStandard)
