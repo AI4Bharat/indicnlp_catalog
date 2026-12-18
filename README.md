@@ -405,7 +405,8 @@ Benchmarks spanning multiple tasks.
 - [BanglaBERT](https://github.com/csebuetnlp/banglabert): Language Model Pretraining and Benchmarks for Low-Resource Language Understanding Evaluation in Bangla. Described in [this paper](https://arxiv.org/abs/2101.00204).
 - [EM-ALBERT](http://catalog.elra.info/en-us/repository/browse/ELRA-W0316/): The first ALBERT model available for Manipuri language which is trained on 1,034,715 Manipuri sentences.
 - [LaBSE](https://tfhub.dev/google/LaBSE/2): Encoder models suitable for sentence retrieval tasks supporting 109 languages (including  all major Indic languages) [[paper]](https://arxiv.org/abs/2007.01852).
-- [LASER3](https://github.com/facebookresearch/fairseq/tree/nllb#laser3-encoder-models): Encoder models suitable for sentence retrieval tasks supporting 200 languages (including 27 Indic languges).
+- [LASER3](https://github.com/facebookresearch/fairseq/tree/nllb#laser3-encoder-models): Encoder models suitable for sentence retrieval tasks supporting 200 languages (including 27 Indic languges\).
+- [Terminus 1](https://huggingface.co/compactintelligence-ai/Terminus-1-GGUF): 1.57B open-weights model for English + 7 Indian languages (Hindi, Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada) with a rebuilt 65,536-token vocabulary; BF16 weights at [Terminus-1](https://huggingface.co/compactintelligence-ai/Terminus-1).
 
 ### <a name='MultilingualWordEmbeddings'></a>Multilingual Word Embeddings
 
