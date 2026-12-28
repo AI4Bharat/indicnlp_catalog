@@ -322,6 +322,9 @@ Benchmarks spanning multiple tasks.
 ### <a name='Dialog'></a>Dialog
 - [a-mma Indic Casual Dialogs Datasets](https://github.com/a-mma/indic_casual_dialogs_dataset)
 - [A Code-Mixed Medical Task-Oriented Dialog Dataset](https://github.com/suman101112/Code-Mixed-TOD-Medical-Dataset): The dataset contains 3005 Telugu–English Code-Mixed dialogs with 29 k utterances covering ten specializations with an average code-mixing index (CMI) of 33.3%. Described in [this paper](https://www.sciencedirect.com/science/article/abs/pii/S0885230822000729).
+- [Mimamsa](https://huggingface.co/collections/compactintelligence-ai/mimamsa-multilingual-indic-instruction-and-reasoning-data-6b3106f55ca3afe05706e100): Open post-training dataset suite for English, Hindi, Bengali, Tamil, Telugu, Marathi, Gujarati and Kannada, from Compact Intelligence.
+  - [Mimamsa-SFT-v1](https://huggingface.co/datasets/compactintelligence-ai/Mimamsa-SFT-v1): 5,203,384 conversations with 8.84B payload tokens (including 2.76B retained thinking tokens) for supervised fine-tuning. Apache 2.0.
+  - [Mimamsa-RL-v1](https://huggingface.co/datasets/compactintelligence-ai/Mimamsa-RL-v1): 846,653 prompts with reference answers for reinforcement learning. Apache 2.0.
 
 ### <a name='Discourse'></a>Discourse
 - [MIDAS-Hindi Discourse Analysis](https://github.com/midas-research/hindi-discourse)
